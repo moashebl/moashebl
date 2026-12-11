@@ -1,9 +1,10 @@
 <div align="center">
 
-<img src="./assets/header-banner.svg" alt="Mohamed Alaa Shebl — Full-Stack & Mobile Software Developer" width="100%" />
+<img src="./assets/header-banner.svg" alt="Mohamed Alaa Shebl — AI Engineer, Full-Stack & Mobile Software Developer" width="100%" />
 
 <br /><br />
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed_Alaa_Shebl-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-alaa-shebl/)
 [![Live App](https://img.shields.io/badge/Live_Web-forekeel.moshebl.site-1F5BD1?style=for-the-badge&logo=vercel&logoColor=white)](https://forekeel.moshebl.site)
 [![AppGallery](https://img.shields.io/badge/Huawei_AppGallery-Forekeel_AI-C7000B?style=for-the-badge&logo=huawei&logoColor=white)](https://appgallery.huawei.com/app/C119561951)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamed.alaashebl5@gmail.com)
@@ -14,14 +15,16 @@
 
 ## About Me
 
-I design, build, and ship end-to-end software across **Python / FastAPI backends**, **PostgreSQL databases**, **Flutter Android apps**, and **modern web clients**—with a focus on deterministic business logic, grounded AI features, and automated verification.
+I am an **AI Engineer** and **Full-Stack & Mobile Software Developer** focused on building practical AI systems—spanning **Natural Language Processing (NLP)**, **grounded LLM applications**, and **neural networks**—backed by production **Python / FastAPI** services, **PostgreSQL** databases, **Flutter** Android apps, and modern web clients.
 
-- Building and maintaining **Forekeel AI**, a live Web and Android inventory planning workspace published on **Huawei AppGallery**.
-- Focused on backend architecture, cross-platform mobile/web UI, and reliable cloud deployments.
+- **AI & NLP Engineering:** Working on NLP and neural-network recognition systems (including from-scratch multi-layer perceptrons and character recognition pipelines) as well as tool-grounded LLM assistants with strict verification and safety guardrails.
+- **End-to-End Product Delivery:** Built and shipped **Forekeel AI**, a live Web and Android inventory planning workspace published on **Huawei AppGallery**.
 
 ---
 
-## Featured Project
+## Featured Projects
+
+### 1. Forekeel AI — Grounded AI Inventory & Decision-Support Workspace
 
 <table>
   <tr>
@@ -29,7 +32,6 @@ I design, build, and ship end-to-end software across **Python / FastAPI backends
       <img src="./assets/forekeel-logo.png" alt="Forekeel AI Logo" width="64" />
     </td>
     <td>
-      <h3>Forekeel AI — Inventory Planning &amp; Decision-Support Workspace</h3>
       <a href="https://forekeel.moshebl.site"><strong>Live Web App</strong></a> &nbsp;·&nbsp;
       <a href="https://appgallery.huawei.com/app/C119561951"><strong>Huawei AppGallery (Android)</strong></a>
       <br />
@@ -41,8 +43,6 @@ I design, build, and ship end-to-end software across **Python / FastAPI backends
 <p align="center">
   <img src="./assets/forekeel-banner.jpg" alt="Forekeel AI Overview" width="100%" />
 </p>
-
-### App Screenshots
 
 <table>
   <tr>
@@ -57,10 +57,24 @@ I design, build, and ship end-to-end software across **Python / FastAPI backends
   </tr>
 </table>
 
-**Key Engineering Highlights**
-- **Backend & Data:** FastAPI REST API + Supabase PostgreSQL with passwordless email OTP sign-in, smart CSV/Excel (`.xlsx`) import with column mapping, and server-side forecasting, stock risk, and purchase allocation engines.
-- **Grounded AI Chat:** Anthropic Claude integrated behind read-only server tools so answers stay grounded in verified account metrics, with daily limits, AI-answer labels, and in-app reporting.
-- **Automated Verification:** Covered with `pytest`, Flutter widget tests, Playwright browser suites, and `ruff`.
+- **Backend & Data:** FastAPI REST API + Supabase PostgreSQL with passwordless email OTP sign-in, smart CSV/Excel (`.xlsx`) import with multilingual column mapping, and deterministic server-side forecasting, risk, and purchase allocation engines.
+- **Grounded LLM Assistant:** Anthropic Claude behind read-only server tools so answers stay grounded in verified metrics, with daily rate limits, AI-answer labels, and in-app content reporting.
+- **Verification:** Covered with `pytest`, Flutter widget tests, Playwright browser suites, and `ruff`.
+
+---
+
+### 2. Neural Network Character Recognition (NLP / Handwriting Recognition)
+
+[![Repository](https://img.shields.io/badge/GitHub-Character--Recognition-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/moashebl/Character-Recognition)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![NLP & OCR](https://img.shields.io/badge/NLP_%26_Handwriting_Recognition-1F5BD1?style=flat-square)
+
+A from-scratch **NumPy Multi-Layer Perceptron (MLP)** for handwritten character recognition (`A–Z` and dynamic multi-class `.npz` datasets), built as part of my work in **NLP and pattern/text recognition**.
+
+- **From-Scratch Neural Network (`src/ann/mlp.py`):** Implemented forward pass, backpropagation, configurable hidden layers, `ReLU` / `Sigmoid` activations, validation splits, and early stopping without high-level ML frameworks.
+- **Training & Evaluation (`train_mlp.py`):** Dynamic class detection, training/validation loss and accuracy curves, and confusion matrix generation.
+- **Interactive Desktop GUI (`gui_app.py`):** Background-threaded Tkinter interface with live training plots, freehand canvas drawing for real-time character prediction, and image upload with top class probability breakdowns.
 
 ---
 
@@ -72,7 +86,9 @@ I design, build, and ship end-to-end software across **Python / FastAPI backends
 
 <br />
 
+![NLP](https://img.shields.io/badge/NLP_%26_LLMs-1F5BD1?style=flat-square&logo=openai&logoColor=white)
 ![Anthropic Claude](https://img.shields.io/badge/Anthropic_Claude-191919?style=flat-square&logo=anthropic&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
@@ -87,7 +103,7 @@ I design, build, and ship end-to-end software across **Python / FastAPI backends
 
 <div align="center">
 
-<img src="./assets/stats-cards.svg" alt="Engineering Snapshot and Primary Languages" width="100%" />
+<img src="./assets/stats-cards.svg" alt="AI Engineering Snapshot and Primary Languages" width="100%" />
 
 </div>
 

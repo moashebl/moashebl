@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="Core Focus and Primary Languages">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="AI Engineering Snapshot and Primary Languages">
   <defs>
     <linearGradient id="cardbg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0D1117"/>
@@ -8,22 +8,22 @@
 
   <!-- Left card: Engineering Focus -->
   <rect x="0.5" y="0.5" width="428" height="209" rx="12" fill="url(#cardbg)" stroke="#30363D"/>
-  <text x="24" y="36" fill="#58A6FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Engineering Snapshot</text>
+  <text x="24" y="36" fill="#58A6FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">AI &amp; Engineering Snapshot</text>
   <line x1="24" y1="48" x2="404" y2="48" stroke="#21262D" stroke-width="1"/>
 
-  <text x="24" y="78" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Flagship Release</text>
-  <text x="404" y="78" text-anchor="end" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Forekeel AI (Web + Android)</text>
+  <text x="24" y="78" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Role &amp; Focus</text>
+  <text x="404" y="78" text-anchor="end" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">AI Engineer · NLP · Full-Stack</text>
 
-  <text x="24" y="108" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Store Distribution</text>
-  <text x="404" y="108" text-anchor="end" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Huawei AppGallery (Live)</text>
+  <text x="24" y="108" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Flagship Release</text>
+  <text x="404" y="108" text-anchor="end" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Forekeel AI (Web + AppGallery)</text>
 
-  <text x="24" y="138" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Backend &amp; Database</text>
-  <text x="404" y="138" text-anchor="end" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">FastAPI + Supabase PostgreSQL</text>
+  <text x="24" y="138" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">AI / ML &amp; NLP</text>
+  <text x="404" y="138" text-anchor="end" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">LLMs · ANNs · Character Recognition</text>
 
-  <text x="24" y="168" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Testing &amp; Quality</text>
-  <text x="404" y="168" text-anchor="end" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">pytest · Flutter Test · Playwright</text>
+  <text x="24" y="168" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Backend &amp; Testing</text>
+  <text x="404" y="168" text-anchor="end" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">FastAPI · Supabase · pytest · Playwright</text>
 
-  <text x="24" y="194" fill="#7EE787" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">● Open to software engineering collaborations &amp; opportunities</text>
+  <text x="24" y="194" fill="#7EE787" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">● Open to AI Engineering &amp; Full-Stack roles and collaborations</text>
 
   <!-- Right card: Top Languages -->
   <rect x="451.5" y="0.5" width="428" height="209" rx="12" fill="url(#cardbg)" stroke="#30363D"/>
@@ -33,29 +33,29 @@
   <!-- Stacked multi-language bar -->
   <g transform="translate(476, 66)">
     <rect x="0" y="0" width="380" height="10" rx="5" fill="#21262D"/>
-    <rect x="0" y="0" width="144" height="10" rx="5" fill="#3572A5"/>
-    <rect x="140" y="0" width="102" height="10" fill="#00B4AB"/>
-    <rect x="242" y="0" width="68" height="10" fill="#F1E05A"/>
-    <rect x="310" y="0" width="40" height="10" fill="#563D7C"/>
-    <rect x="350" y="0" width="30" height="10" rx="5" fill="#E34C26"/>
+    <rect x="0" y="0" width="160" height="10" rx="5" fill="#3572A5"/>
+    <rect x="156" y="0" width="94" height="10" fill="#00B4AB"/>
+    <rect x="250" y="0" width="66" height="10" fill="#F1E05A"/>
+    <rect x="316" y="0" width="36" height="10" fill="#563D7C"/>
+    <rect x="352" y="0" width="28" height="10" rx="5" fill="#E34C26"/>
   </g>
 
   <!-- Legend grid -->
   <circle cx="484" cy="108" r="5" fill="#3572A5"/>
   <text x="498" y="112" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Python</text>
-  <text x="646" y="112" text-anchor="end" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">38%</text>
+  <text x="646" y="112" text-anchor="end" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">42%</text>
 
   <circle cx="678" cy="108" r="5" fill="#00B4AB"/>
   <text x="692" y="112" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Dart (Flutter)</text>
-  <text x="856" y="112" text-anchor="end" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">27%</text>
+  <text x="856" y="112" text-anchor="end" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">25%</text>
 
   <circle cx="484" cy="142" r="5" fill="#F1E05A"/>
   <text x="498" y="146" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">JavaScript</text>
-  <text x="646" y="146" text-anchor="end" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">18%</text>
+  <text x="646" y="146" text-anchor="end" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">17%</text>
 
   <circle cx="678" cy="142" r="5" fill="#563D7C"/>
   <text x="692" y="146" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">CSS</text>
-  <text x="856" y="146" text-anchor="end" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">10%</text>
+  <text x="856" y="146" text-anchor="end" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">9%</text>
 
   <circle cx="484" cy="176" r="5" fill="#E34C26"/>
   <text x="498" y="180" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">HTML &amp; SQL</text>

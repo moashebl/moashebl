@@ -1,6 +1,8 @@
 <div align="center">
 
-![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:1F5BD1&height=210&section=header&text=Mohamed%20Alaa%20Shebl&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20%26%20Mobile%20Software%20Developer&descAlignY=60&descSize=18&animation=fadeIn)
+<img src="./assets/header-banner.svg" alt="Mohamed Alaa Shebl — Full-Stack & Mobile Software Developer" width="100%" />
+
+<br /><br />
 
 [![Live App](https://img.shields.io/badge/Live_Web-forekeel.moshebl.site-1F5BD1?style=for-the-badge&logo=vercel&logoColor=white)](https://forekeel.moshebl.site)
 [![AppGallery](https://img.shields.io/badge/Huawei_AppGallery-Forekeel_AI-C7000B?style=for-the-badge&logo=huawei&logoColor=white)](https://appgallery.huawei.com/app/C119561951)
@@ -81,12 +83,11 @@ I design, build, and ship end-to-end software across **Python / FastAPI backends
 
 ---
 
-## GitHub Activity
+## Overview & Primary Languages
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=moashebl&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=moashebl&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
+<img src="./assets/stats-cards.svg" alt="Engineering Snapshot and Primary Languages" width="100%" />
 
 </div>
 
@@ -94,6 +95,6 @@ I design, build, and ship end-to-end software across **Python / FastAPI backends
 
 <div align="center">
 
-![Footer Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1F5BD1,50:1E3A8A,100:0F172A&height=100&section=footer)
+<img src="./assets/footer-banner.svg" alt="Footer Banner" width="100%" />
 
 </div>

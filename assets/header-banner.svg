@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Mohamed Alaa Shebl — Full-Stack and Mobile Software Developer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="52%" stop-color="#172E6E"/>
+      <stop offset="100%" stop-color="#1F5BD1"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="82%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="18%" cy="76%" r="36%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="rounded">
+      <rect width="1200" height="240" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect width="1200" height="240" fill="url(#bg)"/>
+    <rect width="1200" height="240" fill="url(#grid)"/>
+    <rect width="1200" height="240" fill="url(#glow1)"/>
+    <rect width="1200" height="240" fill="url(#glow2)"/>
+    <path d="M0,196 C260,236 460,164 760,202 C950,226 1090,192 1200,174 L1200,240 L0,240 Z" fill="#FFFFFF" fill-opacity="0.07"/>
+    <path d="M0,214 C300,180 620,242 940,198 C1060,182 1140,196 1200,204 L1200,240 L0,240 Z" fill="#FFFFFF" fill-opacity="0.05"/>
+
+    <rect x="466" y="38" width="268" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.12" stroke="#93C5FD" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="600" y="56" text-anchor="middle" fill="#DBEAFE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.6">GITHUB.COM / MOASHEBL</text>
+
+    <text x="600" y="122" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.6">Mohamed Alaa Shebl</text>
+
+    <text x="600" y="160" text-anchor="middle" fill="#BFDBFE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="500" letter-spacing="0.3">Full-Stack &amp; Mobile Software Developer  ·  Python · FastAPI · Flutter · AI Systems</text>
+  </g>
+</svg>
